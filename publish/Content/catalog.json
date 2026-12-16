@@ -1,0 +1,50 @@
+{
+  "brand": "Cali Lotion Candle",
+  "products": [
+    {
+      "title": "Candle Lotion Coconut (pcs) \u2013 Cali",
+      "url": "https://madebynaturelb.com/shop/candle-glass-coconut-pcs-cali-lotion-candle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Coconut-pcs-Cali-scaled.jpg",
+      "price": "22.50",
+      "file": "candle-glass-coconut-pcs-cali-lotion-candle.jpg"
+    },
+    {
+      "title": "Candle Lotion Lavender (pcs) \u2013 Cali",
+      "url": "https://madebynaturelb.com/shop/candle-glass-lavender-pcs-cali-lotion-candle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Lavender-pcs-Cali-scaled.jpeg",
+      "price": "22.50",
+      "file": "candle-glass-lavender-pcs-cali-lotion-candle.jpeg"
+    },
+    {
+      "title": "Candle Lotion Mango (pcs) \u2013 Cali",
+      "url": "https://madebynaturelb.com/shop/candle-glass-mango-pcs-cali-lotion-candle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Mango-pcs-Cali-scaled.jpeg",
+      "price": "22.50",
+      "file": "candle-glass-mango-pcs-cali-lotion-candle.jpeg"
+    },
+    {
+      "title": "Candle Lotion Sweet Vanilla (pcs) \u2013 Cali",
+      "url": "https://madebynaturelb.com/shop/candle-glass-sweet-vanilla-pcs-cali-lotion-candle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Sweet-Vanilla-pcs-Cali-scaled.jpeg",
+      "price": "22.50",
+      "file": "candle-glass-sweet-vanilla-pcs-cali-lotion-candle.jpeg"
+    },
+    {
+      "title": "Candle Lotion Oud (pcs) \u2013 Cali",
+      "url": "https://madebynaturelb.com/shop/candle-glass-oud-pcs-cali-lotion-candle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Oud-pcs-Cali-scaled.jpeg",
+      "price": "22.50",
+      "file": "candle-glass-oud-pcs-cali-lotion-candle.jpeg"
+    },
+    {
+      "title": "Candle Lotion Pine (pcs) \u2013 Cali",
+      "url": "https://madebynaturelb.com/shop/candle-glass-pine-pcs-cali-lotion-candle/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Pine-pcs-Cali-scaled.jpeg",
+      "price": "22.50",
+      "file": "candle-glass-pine-pcs-cali-lotion-candle.jpeg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=cali-lotion-candle"
+}
