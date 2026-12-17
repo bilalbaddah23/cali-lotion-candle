@@ -1,50 +1,122 @@
 {
   "brand": "Cali Lotion Candle",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=cali-lotion-candle",
+  "category": "Fragrance collection",
+  "tagline": "A scent for every room",
+  "intro": "Explore six fragrances, from soft coconut and vanilla to pine and oud. Save a shortlist for your next gift.",
+  "about": "Cali Lotion Candle offers lotion candles, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/candle-glass-coconut-pcs-cali-lotion-candle.jpg",
+  "story": "/images/candle-glass-lavender-pcs-cali-lotion-candle.jpeg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Candle Lotion Coconut (pcs) \u2013 Cali",
-      "url": "https://madebynaturelb.com/shop/candle-glass-coconut-pcs-cali-lotion-candle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Coconut-pcs-Cali-scaled.jpg",
-      "price": "22.50",
-      "file": "candle-glass-coconut-pcs-cali-lotion-candle.jpg"
+      "id": "candle-lotion-coconut-pcs",
+      "name": "Candle Lotion Coconut (pcs)",
+      "collection": "Lotion candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Lotion Coconut (pcs), from Cali Lotion Candle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 22.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/candle-glass-coconut-pcs-cali-lotion-candle.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/candle-glass-coconut-pcs-cali-lotion-candle/"
     },
     {
-      "title": "Candle Lotion Lavender (pcs) \u2013 Cali",
-      "url": "https://madebynaturelb.com/shop/candle-glass-lavender-pcs-cali-lotion-candle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Lavender-pcs-Cali-scaled.jpeg",
-      "price": "22.50",
-      "file": "candle-glass-lavender-pcs-cali-lotion-candle.jpeg"
+      "id": "candle-lotion-lavender-pcs",
+      "name": "Candle Lotion Lavender (pcs)",
+      "collection": "Lotion candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Lotion Lavender (pcs), from Cali Lotion Candle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 22.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/candle-glass-lavender-pcs-cali-lotion-candle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/candle-glass-lavender-pcs-cali-lotion-candle/"
     },
     {
-      "title": "Candle Lotion Mango (pcs) \u2013 Cali",
-      "url": "https://madebynaturelb.com/shop/candle-glass-mango-pcs-cali-lotion-candle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Mango-pcs-Cali-scaled.jpeg",
-      "price": "22.50",
-      "file": "candle-glass-mango-pcs-cali-lotion-candle.jpeg"
+      "id": "candle-lotion-mango-pcs",
+      "name": "Candle Lotion Mango (pcs)",
+      "collection": "Lotion candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Lotion Mango (pcs), from Cali Lotion Candle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 22.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/candle-glass-mango-pcs-cali-lotion-candle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/candle-glass-mango-pcs-cali-lotion-candle/"
     },
     {
-      "title": "Candle Lotion Sweet Vanilla (pcs) \u2013 Cali",
-      "url": "https://madebynaturelb.com/shop/candle-glass-sweet-vanilla-pcs-cali-lotion-candle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Sweet-Vanilla-pcs-Cali-scaled.jpeg",
-      "price": "22.50",
-      "file": "candle-glass-sweet-vanilla-pcs-cali-lotion-candle.jpeg"
+      "id": "candle-lotion-sweet-vanilla-pcs",
+      "name": "Candle Lotion Sweet Vanilla (pcs)",
+      "collection": "Lotion candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Lotion Sweet Vanilla (pcs), from Cali Lotion Candle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 22.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/candle-glass-sweet-vanilla-pcs-cali-lotion-candle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/candle-glass-sweet-vanilla-pcs-cali-lotion-candle/"
     },
     {
-      "title": "Candle Lotion Oud (pcs) \u2013 Cali",
-      "url": "https://madebynaturelb.com/shop/candle-glass-oud-pcs-cali-lotion-candle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Oud-pcs-Cali-scaled.jpeg",
-      "price": "22.50",
-      "file": "candle-glass-oud-pcs-cali-lotion-candle.jpeg"
+      "id": "candle-lotion-oud-pcs",
+      "name": "Candle Lotion Oud (pcs)",
+      "collection": "Lotion candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Lotion Oud (pcs), from Cali Lotion Candle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 22.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/candle-glass-oud-pcs-cali-lotion-candle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/candle-glass-oud-pcs-cali-lotion-candle/"
     },
     {
-      "title": "Candle Lotion Pine (pcs) \u2013 Cali",
-      "url": "https://madebynaturelb.com/shop/candle-glass-pine-pcs-cali-lotion-candle/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2024/04/Candle-Lotion-Pine-pcs-Cali-scaled.jpeg",
-      "price": "22.50",
-      "file": "candle-glass-pine-pcs-cali-lotion-candle.jpeg"
+      "id": "candle-lotion-pine-pcs",
+      "name": "Candle Lotion Pine (pcs)",
+      "collection": "Lotion candles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Candle Lotion Pine (pcs), from Cali Lotion Candle. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 22.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/candle-glass-pine-pcs-cali-lotion-candle.jpeg"
+      ],
+      "source": "https://madebynaturelb.com/shop/candle-glass-pine-pcs-cali-lotion-candle/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=cali-lotion-candle"
+  "services": [],
+  "branches": []
 }
